@@ -1,0 +1,19 @@
+﻿# Local reference/vendor directories
+qbr/
+data-stuffs/
+
+# Editor and Python artifacts
+.vscode/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Empty scratch files from local exploration
+temp2.py
+temp3.py
+
+# OS artifacts
+.DS_Store
+Thumbs.db
